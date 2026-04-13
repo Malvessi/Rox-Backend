@@ -1,0 +1,15 @@
+D:\Projetos\Rox\Bakend\StockManager.Application\bin\Debug\net8.0\StockManager.Application.deps.json
+D:\Projetos\Rox\Bakend\StockManager.Application\bin\Debug\net8.0\StockManager.Application.dll
+D:\Projetos\Rox\Bakend\StockManager.Application\bin\Debug\net8.0\StockManager.Application.pdb
+D:\Projetos\Rox\Bakend\StockManager.Application\bin\Debug\net8.0\StockManager.Domain.dll
+D:\Projetos\Rox\Bakend\StockManager.Application\bin\Debug\net8.0\StockManager.Domain.pdb
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockManager.Application.csproj.AssemblyReference.cache
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockManager.Application.AssemblyInfoInputs.cache
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockManager.Application.AssemblyInfo.cs
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockManager.Application.csproj.CoreCompileInputs.cache
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockMan.16EC2720.Up2Date
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockManager.Application.dll
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\refint\StockManager.Application.dll
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\StockManager.Application.pdb
+D:\Projetos\Rox\Bakend\StockManager.Application\obj\Debug\net8.0\ref\StockManager.Application.dll

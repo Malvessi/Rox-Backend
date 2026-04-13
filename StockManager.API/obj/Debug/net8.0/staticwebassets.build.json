@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ScnjhEvMTmRn/WcMy1bJthUFMw4KqaLwbOnUbme+Yg8=",
+  "Source": "StockManager.API",
+  "BasePath": "_content/StockManager.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

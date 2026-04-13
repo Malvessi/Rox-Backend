@@ -1,0 +1,11 @@
+D:\Projetos\Rox\Bakend\StockManager.Domain\bin\Debug\net8.0\StockManager.Domain.deps.json
+D:\Projetos\Rox\Bakend\StockManager.Domain\bin\Debug\net8.0\StockManager.Domain.dll
+D:\Projetos\Rox\Bakend\StockManager.Domain\bin\Debug\net8.0\StockManager.Domain.pdb
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\StockManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\StockManager.Domain.AssemblyInfoInputs.cache
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\StockManager.Domain.AssemblyInfo.cs
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\StockManager.Domain.csproj.CoreCompileInputs.cache
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\StockManager.Domain.dll
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\refint\StockManager.Domain.dll
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\StockManager.Domain.pdb
+D:\Projetos\Rox\Bakend\StockManager.Domain\obj\Debug\net8.0\ref\StockManager.Domain.dll
